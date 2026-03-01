@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YEOBAEK - Fragrance</title>
+
+    <!-- Fonts: Playfair Display (Serif) & Noto Serif KR (Myeongjo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@200;300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">YEOBAEK</div>
+            <nav class="nav">
+                <a href="#philosophy">Philosophy</a>
+                <a href="#scents">Scents</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <!-- Section 1: Hero (The Void) -->
+        <section class="section hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="char">Y</span>
+                    <span class="char">E</span>
+                    <span class="char">O</span>
+                    <span class="char">B</span>
+                    <span class="char">A</span>
+                    <span class="char">E</span>
+                    <span class="char">K</span>
+                </h1>
+                <p class="hero-subtitle gsap-fade-in-delayed">채움보다 비움으로, 여백</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- Section 2: Philosophy (The Moon Jar) -->
+        <section class="section philosophy" id="philosophy">
+            <div class="container grids-2">
+                <div class="phi-text gsap-fade-in">
+                    <h2 class="section-title">비움과 채움의 미학.<br>달항아리</h2>
+                    <div class="divider"></div>
+                    <p class="section-desc">
+                        가득 채우지 않아 더 큰 것을 담을 수 있는 달항아리의 넉넉한 형태처럼,<br>
+                        여백(YEOBAEK)은 일상의 복잡함을 비워내고 그 자리에 위로가 되는<br>
+                        향기를 채워 넣습니다. 꾸밈없이 순수한 백색의 정갈함을 당신의 살결 위에.
+                    </p>
+                </div>
+                <div class="phi-image gsap-parallax">
+                    <img src="img/yeobaek_moon_jar_1772358149452.png" alt="YEOBAEK Moon Jar" class="moon-jar">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Our Scents (Fragrance Lineup) -->
+        <section class="section scents" id="scents">
+            <div class="container">
+                <div class="scents-header gsap-fade-in">
+                    <h2 class="section-title text-center">Our Scents</h2>
+                    <p class="section-desc text-center">달항아리의 선을 닮은 부드러운 향의 노트</p>
+                </div>
+
+                <div class="scent-grid">
+                    <!-- Scent 1 -->
+                    <div class="scent-card gsap-fade-in">
+                        <div class="scent-image-wrapper">
+                            <img src="img/yeobaek_perfume_bottle_1_1772358162138.png" alt="No.01 White Linen"
+                                class="bottle">
+                        </div>
+                        <div class="scent-info">
+                            <h3 class="scent-name">No.01 White Linen</h3>
+                            <p class="scent-notes">Top: Bergamot / Middle: Cotton / Base: White Musk</p>
+                            <p class="scent-desc">가장 순수한 형태의 깨끗함. 하얀 리넨 셔츠 위로 부서지는 아침 햇살의 포근한 향기.</p>
+                        </div>
+                    </div>
+
+                    <!-- Scent 2 -->
+                    <div class="scent-card gsap-fade-in">
+                        <div class="scent-image-wrapper">
+                            <video src="img/Lid_opens_and_moves_upward_delpmaspu_.mp4" class="bottle" autoplay muted
+                                playsinline></video>
+                        </div>
+                        <div class="scent-info">
+                            <h3 class="scent-name">No.02 Ceramic Earth</h3>
+                            <p class="scent-notes">Top: Sage / Middle: Clay / Base: Sandalwood</p>
+                            <p class="scent-desc">달항아리를 빚어내는 흙의 깊이감. 차분하게 가라앉은 우디와 은은한 얼스의 조화.</p>
+                        </div>
+                    </div>
+
+                    <!-- Scent 3 -->
+                    <div class="scent-card gsap-fade-in">
+                        <div class="scent-image-wrapper">
+                            <img src="img/yeobaek_perfume_bottle_3_1772358193402.png" alt="No.03 Pale Dawn"
+                                class="bottle">
+                        </div>
+                        <div class="scent-info">
+                            <h3 class="scent-name">No.03 Pale Dawn</h3>
+                            <p class="scent-notes">Top: Dew / Middle: Green Tea / Base: Vetiver</p>
+                            <p class="scent-desc">물안개 피어오르는 새벽의 정적. 옅은 연초록빛 싱그러움과 이슬 맺힌 풀향기.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <h2 class="footer-logo">YEOBAEK</h2>
+                <p class="footer-copy">© 2026 YEOBAEK. All rights reserved.</p>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="footer-link">Instagram</a>
+                <a href="#" class="footer-link">Contact Us</a>
+                <a href="#" class="footer-link">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts: GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
